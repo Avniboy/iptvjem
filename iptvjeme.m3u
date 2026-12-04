@@ -32,7 +32,7 @@ https://tringliveviz.akamaized.net/delta/105/out/u/1220_13.m3u8
 #EXTINF:-1 tvg-id="kosovo-1" tvg-name="Kanal Kosovë 1" tvg-logo="https://camo.githubusercontent.com/96595d606adbd514f776e866d896f34c778ca958361b57dd820be01e221b2f43/68747470733a2f2f692e696d6775722e636f6d2f4a644b787363732e706e67" group-title="Kosovë",Alb Kanale Music
 https://albportal.net/albkanalemusic.m3u8
 
-#EXTINF:-1 tvg-id="kosovo-2" tvg-name="Kanal Kosovë 2" tvg-logo="https://placehold.co/300x100/blue/white?text=KS+2" group-title="Kosovë",Kanal Kosovë 2
+#EXTINF:-1 tvg-id="kosovo-2" tvg-name="Kanal Kosovë 2" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" group-title="Kosovë",Kanal Kosovë 2
 https://example.com/test/kosovo-2.m3u8
 
 
