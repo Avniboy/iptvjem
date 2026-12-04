@@ -47,7 +47,7 @@ http://88.212.15.50/live/mb_dance/index.m3u8
 #EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://github.com/Avniboy/iptvjem/blob/main/logoiptv/music%20box%20hits.webp" group-title="UK",Music box hits
 http://88.212.15.50/live/mb_hits/index.m3u8
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://github.com/Avniboy/iptvjem/blob/main/logoiptv/music%20box%20sexy.webp" group-title="UK",Music box sexy
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/music%20box%20sexy.webp" group-title="UK",Music box sexy
 http://88.212.15.50/live/mb_sexy/index.m3u8
 
 
