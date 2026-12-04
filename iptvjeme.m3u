@@ -38,13 +38,13 @@ https://example.com/test/kosovo-2.m3u8
 
 ########## KANALE - UK ##########
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://github.com/Avniboy/iptvjem/blob/main/logoiptv/music%20box%20classic.png" group-title="UK",Music box classic
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/music%20box%20classic.png" group-title="UK",Music box classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://github.com/Avniboy/iptvjem/blob/main/logoiptv/music%20box%20dance.webp" group-title="UK",Music box dance
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/music%20box%20dance.webp" group-title="UK",Music box dance
 http://88.212.15.50/live/mb_dance/index.m3u8
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://github.com/Avniboy/iptvjem/blob/main/logoiptv/music%20box%20hits.webp" group-title="UK",Music box hits
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/music%20box%20hits.webp" group-title="UK",Music box hits
 http://88.212.15.50/live/mb_hits/index.m3u8
 
 #EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/music%20box%20sexy.webp" group-title="UK",Music box sexy
