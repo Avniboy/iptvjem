@@ -32,9 +32,6 @@ https://tringliveviz.akamaized.net/delta/105/out/u/1220_13.m3u8
 #EXTINF:-1 tvg-id="kosovo-1" tvg-name="Kanal Kosovë 1" tvg-logo="https://camo.githubusercontent.com/96595d606adbd514f776e866d896f34c778ca958361b57dd820be01e221b2f43/68747470733a2f2f692e696d6775722e636f6d2f4a644b787363732e706e67" group-title="Kosovë",Alb Kanale Music
 https://albportal.net/albkanalemusic.m3u8
 
-#EXTINF:-1 tvg-id="kosovo-2" tvg-name="Kanal Kosovë 2" tvg-logo="https://musicboxdance.com/music_box_dance_logo.png" group-title="Kosovë",Kanal Kosovë 2
-https://example.com/test/kosovo-2.m3u8
-
 
 ########## KANALE - UK ##########
 
@@ -56,8 +53,15 @@ http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 tvg-id="ger-1" tvg-name="Kanal Germany 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/DELUX.webp" group-title="Germany",Delux DANCE
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Music_Box_Classic_2024.svg/revision/latest?cb=20251114202437" group-title="UK",Music box dance
-http://88.212.15.50/live/mb_dance/index.m3u8
+#EXTINF:-1 tvg-id="ger-1" tvg-name="Kanal Germany 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/deluxe%20lounge.webp" group-title="Germany",Delux LOUNGE
+https://jmp2.uk/stvp-CHAJ0500413A
+
+#EXTINF:-1 tvg-id="ger-1" tvg-name="Kanal Germany 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/deluxe%20music.webp" group-title="Germany",Delux MUSIC
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-id="ger-1" tvg-name="Kanal Germany 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/deluxe%20rap.webp" group-title="Germany",Delux RAP
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
+
 
 ########## VOD - ANTENA PROD - autobiografi ##########
 
