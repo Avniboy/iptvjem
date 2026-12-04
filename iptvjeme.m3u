@@ -74,11 +74,29 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/mas
 #EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/total%20music.png" group-title="Spain",Total Music Hits
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.m3u8
 
-#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/totalmusic-concerts.png" group-title="Spain",Total Music Concerts
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20channel.webp" group-title="Spain",ENT Channel
+https://cdn.40mediagroup.com/live/c7eds/ENT_Channel/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
-#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/totalmusic-dance.png" group-title="Spain",Total Music Dance
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/enttmovies.png" group-title="Spain",ENT Movies
+https://cdn.40mediagroup.com/live/c7eds/ENT_Movies/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20family.png" group-title="Spain",ENT Family
+https://cdn.40mediagroup.com/live/c7eds/ENT_Family/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20extreme.png" group-title="Spain",ENT Extreme
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20comedy.webp" group-title="Spain",ENT Comedy
+https://cdn.40mediagroup.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20drama.png" group-title="Spain",ENT Drama
+https://cdn.40mediagroup.com/live/c7eds/ENT_Drama/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20classic.png" group-title="Spain",ENT Classic
+https://cdn.40mediagroup.com/live/c7eds/ENT_Classics/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 tvg-id="spa-1" tvg-name="Kanal Spain 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/ent%20life.png" group-title="Spain",ENT Life
+https://cdn.40mediagroup.com/live/c7eds/ENT_Life/SA_LIVE_hls_enc/tracks-v1a1/mono.ts.m3u8
 
 
 ########## VOD - ANTENA PROD - autobiografi ##########
