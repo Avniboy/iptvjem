@@ -39,7 +39,7 @@ https://example.com/test/kosovo-2.m3u8
 ########## KANALE - UK ##########
 
 #EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://satkurier.pl/uploads/115728.jpg" group-title="UK",Music box classic
-http://88.212.15.50/live/mb_classic/index.m3u8
+http://88.212.15.50/live/mb_dance/index.m3u8
 
 ########## VOD - ANTENA PROD - autobiografi ##########
 
