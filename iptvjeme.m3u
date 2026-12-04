@@ -38,8 +38,8 @@ https://example.com/test/kosovo-2.m3u8
 
 ########## KANALE - UK ##########
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://i.ytimg.com/vi/es-qX71DBM4/maxresdefault.jpg" group-title="UK",MTV Biggest pop
-https:\\jmp2.uk\plu-5d14fd1a252d35decbc4080c.m3u8
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://satkurier.pl/uploads/115728.jpg" group-title="UK",Music box classic
+http://88.212.15.50/live/mb_classic/index.m3u
 
 ########## VOD - ANTENA PROD - autobiografi ##########
 
