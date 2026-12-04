@@ -109,6 +109,19 @@ https://stream.rtl.lu/data/live/tele/rtltodayradio/720p.m3u8
 https://tmf-nl-nl.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-yourchannels-10-restreaming/bitok/eyJzdGlkIjoiMzUzNGNiZTAtNWY4MS00ZmU4LWE1NGYtYjgyMjJmMTM3ZmZjIiwibWt0IjoibmwiLCJjaCI6IjEwIiwicHRmIjo1fQ%3D%3D/mpgmedia/TMF/TMF_NL/TMF_NL.m3u8
 
 
+########## KANALE - Bulgary ##########
+
+#EXTINF:-1 tvg-id="bul-1" tvg-name="Kanal Bulgary 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/thevoicebg.png" group-title="Bulgary",The Voice TV
+https://bss1.neterra.tv/thevoice/thevoice.m3u8
+
+#EXTINF:-1 tvg-id="bul-1" tvg-name="Kanal Bulgary 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/magictvbg.png" group-title="Bulgary",Magic TV
+https://bss1.neterra.tv/magictv/magictv.m3u8
+
+########## KANALE - Puerto Rico ##########
+
+#EXTINF:-1 tvg-id="prc-1" tvg-name="Kanal Puerto Rico 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/Screenshot%202026-12-04%20134127.png" group-title="Puerto Rico",The Retro Channel
+https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
+
 ########## VOD - ANTENA PROD - autobiografi ##########
 
 #EXTINF:-1 tvg-id="antena prod-autobigorafi" tvg-name="Antena prod autobiografi" tvg-logo="https://i.ibb.co/whGf1487/Screenshot-2026-10-24-140952.png" group-title="Antena Prod | Autobigorafi",Lulzim Murseli - Pasionant i letrave
