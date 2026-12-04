@@ -133,6 +133,11 @@ https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="rom-1" tvg-name="Kanal Romania 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/tele7music.png" group-title="Romania",Tele 7 Music
 https://live.tele7music.ro/hls/stream/index.m3u8
 
+########## KANALE - Serbia ##########
+
+#EXTINF:-1 tvg-id="ser-1" tvg-name="Kanal Serbia 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/tdi%20radio.png" group-title="Serbia",TDI Radio
+https://peer2.tdiradio.com/static/streaming-playlists/hls/8f5d84ce-e8ac-4109-9975-9665f5605557/master.m3u8
+
 ########## VOD - ANTENA PROD - autobiografi ##########
 
 #EXTINF:-1 tvg-id="antena prod-autobigorafi" tvg-name="Antena prod autobiografi" tvg-logo="https://i.ibb.co/whGf1487/Screenshot-2026-10-24-140952.png" group-title="Antena Prod | Autobigorafi",Lulzim Murseli - Pasionant i letrave
