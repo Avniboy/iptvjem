@@ -41,7 +41,7 @@ https://example.com/test/kosovo-2.m3u8
 #EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://satkurier.pl/uploads/115728.jpg" group-title="UK",Music box classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 
-#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://logos.fandom.com/wiki/Music_Box_Classic?file=Music_Box_Classic_2024.svg" group-title="UK",Music box dance
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Music_Box_Classic_2024.svg/revision/latest?cb=20251114202437" group-title="UK",Music box dance
 http://88.212.15.50/live/mb_dance/index.m3u8
 
 ########## VOD - ANTENA PROD - autobiografi ##########
