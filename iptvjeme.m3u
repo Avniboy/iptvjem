@@ -128,6 +128,11 @@ https://bss1.neterra.tv/magictv/magictv.m3u8
 #EXTINF:-1 tvg-id="prc-1" tvg-name="Kanal Puerto Rico 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/Screenshot%202026-12-04%20134127.png" group-title="Puerto Rico",The Retro Channel
 https://583ed2f226ac2.streamlock.net/theretrochannel/stream/playlist.m3u8
 
+########## KANALE - Romania ##########
+
+#EXTINF:-1 tvg-id="rom-1" tvg-name="Kanal Romania 1" tvg-logo="https://raw.githubusercontent.com/Avniboy/iptvjem/refs/heads/main/logoiptv/tele7music.png" group-title="Romania",Tele 7 Music
+https://live.tele7music.ro/hls/stream/index.m3u8
+
 ########## VOD - ANTENA PROD - autobiografi ##########
 
 #EXTINF:-1 tvg-id="antena prod-autobigorafi" tvg-name="Antena prod autobiografi" tvg-logo="https://i.ibb.co/whGf1487/Screenshot-2026-10-24-140952.png" group-title="Antena Prod | Autobigorafi",Lulzim Murseli - Pasionant i letrave
