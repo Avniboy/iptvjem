@@ -36,10 +36,10 @@ https://albportal.net/albkanalemusic.m3u8
 https://example.com/test/kosovo-2.m3u8
 
 
-########## KANALE - POLONI ##########
+########## KANALE - UK ##########
 
-#EXTINF:-1 tvg-id="poloni-1" tvg-name="Kanal Poloni 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ae/4FunDance-Logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" group-title="Poloni",4 fun Dance
-http://92.114.85.87:8018/play/a00k/index.m3u8
+#EXTINF:-1 tvg-id="uk-1" tvg-name="Kanal UK 1" tvg-logo="https://i.ytimg.com/vi/es-qX71DBM4/maxresdefault.jpg" group-title="UK",MTV Biggest pop
+https:\\jmp2.uk\plu-5d14fd1a252d35decbc4080c.m3u8
 
 ########## VOD - ANTENA PROD - autobiografi ##########
 
